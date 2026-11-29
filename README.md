@@ -1,85 +1,140 @@
-Hi there! I'm Shreyansh Singh
-================================
-
-Aspiring **Software & Cybersecurity Developer**.  
-I started coding in 9th grade, and now I’m learning how to build real projects in C++ and JavaScript while exploring how systems can be attacked and defended.
-
-
 <div align="center">
-  <img src="donut.gif" width="300" alt="Spinning Donut" />
+
+<img src="assets/infinity-code-gauntlet.png" alt="The Infinity Code Gauntlet" width="100%" />
+
+# Hi there, I'm Shreyansh Singh
+
+**Software Developer & Cybersecurity Learner**
+*I build things, then learn how to break them, so what I ship holds up.*
+
+First-year **B.Tech CSE** student · coding since 9th grade · now turning that habit into real desktop apps, web apps and AI experiments
+
+<img src="donut.gif" width="260" alt="Spinning Donut" />
+
 </div>
 
+---
 
-Tags
--------
+## The Infinity Code Gauntlet
 
-12th-grade student · C++ developer · JavaScript & Electron learner · Cybersecurity enthusiast · Desktop & web projects · DSA & LeetCode (soon) · VS Code · Git · GitHub
+Every dev collects a few "stones" along the way. This is my gauntlet, and it's still being forged.
 
-Tech & Tools
-----------------
+| Stone | Language | What it powers for me |
+|:--:|:--|:--|
+| **Core** | **C++** | My main language: DSA, core CS fundamentals and desktop apps |
+| **Automation** | **Python** | Tkinter GUI apps (folder organizer, Pomodoro timer) and security scripts |
+| **Structure** | **Java** | Core Java roadmap and beginner projects |
+| **Web** | **JavaScript** | React, Electron and small productivity tools |
+| **Speed** | **Go** | Fundamentals and practice code |
+| **The Centerpiece** | **Rust** | Sits at the heart of the gauntlet on my wishlist. Next to claim. |
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2b%2b&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+> *Not all stones are equal yet, and that's the fun part. The gauntlet gets heavier as I learn more.*
 
-OS & Security
-----------------
+---
 
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+## What I do
 
-IDEs & Tools
----------------
+- Build desktop and web projects in **C++**, **JavaScript**, **React** and **Electron**
+- Explore **Java**, **Go** and **machine learning with PyTorch**
+- Practice **DSA** to build strong core computer science fundamentals
 
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+## What I'm exploring
 
-What I’m doing right now
----------------------------
+- Network security, password hashing and log analysis
+- How systems get attacked, and how to defend them
 
-- Learning C++ as my main language for DSA and core computer science.
-- Building small desktop and web projects in C++ and JavaScript to understand real-world workflows.
-- Exploring cybersecurity basics (network security, password hashing, log analysis) as a student learner.
-- Planning to start LeetCode with easy problems once my DSA basics are more solid.
+## What I'm doing right now
 
-Projects & Repositories
---------------------------
+- Learning **C++** as my main language for DSA and core computer science
+- Building desktop and web projects in C++ and JavaScript to understand real-world workflows
+- Exploring Java, Go, React.js and PyTorch alongside my core languages
+- Studying cybersecurity basics (network security, password hashing, log analysis) as a student learner
 
-I keep most of my work public to track my progress and share what I’m learning:
+---
 
-- `C_plus_plus__projects` – C++ practice projects and mini apps.
-- `JavaScript` – small JS apps and experiments as I learn frontend and basic logic.
-- `CyberSecurity` – notes, scripts, and experiments related to security fundamentals.
+## Tech & Tools
 
-As I improve, I’m turning these into more polished, documented projects with clearer READMEs and screenshots.
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2b%2b&logoColor=white)](https://isocpp.org/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)](https://www.electronjs.org/)
+[![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)](https://www.qt.io/)
 
+**OS & Security**
+
+[![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)](https://www.kali.org/)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)](https://www.kernel.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Shreyansh-DevHub)
+
+**IDEs & Tools**
+
+[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)](https://www.notion.so/)
+
+---
 
 ## Featured Projects
 
-* **[AI-HAR On-board BAS Experiment](https://github.com/Shreyansh-DevHub/AI-HAR-_On-board_BAS_Experiment)**
+| Project | Link |
+|:--|:--|
+| **AI-HAR On-board BAS Experiment** | [View repo](https://github.com/Shreyansh-DevHub/AI-HAR-_On-board_BAS_Experiment) |
+| **ROOTED Farm Analysis App** | [View repo](https://github.com/Shreyansh-DevHub/ROOTED-farm-analysis-app) |
+| **Lotus Management Project** | [View repo](https://github.com/Shreyansh-DevHub/lotus-management-project) |
 
-* **[ROOTED Farm Analysis App](https://github.com/Shreyansh-DevHub/ROOTED-farm-analysis-app)**
+## Projects & Repositories
 
-* **[Lotus Management Project](https://github.com/Shreyansh-DevHub/lotus-management-project)**
+I keep most of my work public to track my progress and share what I'm learning.
 
+- [`C_plus_plus__projects`](https://github.com/Shreyansh-DevHub/C_plus_plus__projects): C++ practice projects and mini apps
+- [`JavaScript`](https://github.com/Shreyansh-DevHub/JavaScript): small JS apps and experiments as I learn frontend and basic logic
+- [`React-JS`](https://github.com/Shreyansh-DevHub/React-JS): React practice projects (clock, to-do list, counter, color picker and more)
+- [`Python`](https://github.com/Shreyansh-DevHub/Python): 10 small Tkinter GUI apps, including a folder organizer and a Pomodoro timer
+- [`Machine_Learning`](https://github.com/Shreyansh-DevHub/Machine_Learning): machine learning practice projects and experiments
+- [`Java`](https://github.com/Shreyansh-DevHub/Java): core Java learning roadmap and beginner projects
+- [`GoLang`](https://github.com/Shreyansh-DevHub/GoLang): Go fundamentals and practice code
+- [`CyberSecurity`](https://github.com/Shreyansh-DevHub/CyberSecurity): CompTIA Network+ and Security+ notes plus hands-on Python projects
+- [`My_Coding_Journey`](https://github.com/Shreyansh-DevHub/My_Coding_Journey): where it started, my early code from Grade 9 and Grade 10
 
-Goals
---------
+As I improve, I'm turning these into more polished, documented projects with clearer READMEs and screenshots.
 
-- Build a strong foundation in C++ and DSA before and during my first year of college.
-- Use JavaScript and Electron for personal productivity tools and small desktop apps.
-- Gradually move into deeper cybersecurity topics once my basics are solid.
+---
 
+## Goals
 
-## 🌐 Connect with Me
+- [ ] Build a strong foundation in C++ and DSA during my first year of college and beyond
+- [ ] Use JavaScript and Electron for personal productivity tools and small desktop apps
+- [ ] Ship one polished security project, then grow into deeper cybersecurity work
+- [ ] Claim the centerpiece stone: pick up Rust
+
+---
+
+## GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Shreyansh-DevHub&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" height="160" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shreyansh-DevHub&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="160" />
+
+</div>
+
+---
+
+## Connect with Me
 
 [![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyansh-singh-851a09375)
 [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/941354318714503239)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lab.shreyansh.singh@gmail.com)
 
+<div align="center">
+
+*Forging the gauntlet, one commit at a time.*
+
+</div>
