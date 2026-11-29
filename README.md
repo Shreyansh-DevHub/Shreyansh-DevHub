@@ -2,16 +2,32 @@
 
 <img src="assets/infinity-code-gauntlet.png" alt="The Infinity Code Gauntlet" width="100%" />
 
-# Hi there, I'm Shreyansh Singh
+<br />
 
-**Software Developer & Cybersecurity Learner**
+# Shreyansh Singh
+
+**Software Developer &nbsp;|&nbsp; Cybersecurity Learner**
+
 *I build things, then learn how to break them, so what I ship holds up.*
 
-First-year **B.Tech CSE** student · coding since 9th grade · now turning that habit into real desktop apps, web apps and AI experiments
+<br />
 
-<img src="donut.gif" width="260" alt="Spinning Donut" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyansh-singh-851a09375)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lab.shreyansh.singh@gmail.com)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discordapp.com/users/941354318714503239)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Shreyansh-DevHub)
+
+<br />
+
+[About](#about) &nbsp;&middot;&nbsp; [Languages](#the-infinity-code-gauntlet) &nbsp;&middot;&nbsp; [Featured Projects](#featured-projects) &nbsp;&middot;&nbsp; [Repositories](#projects--repositories) &nbsp;&middot;&nbsp; [Goals](#goals)
 
 </div>
+
+---
+
+## About
+
+First-year B.Tech CSE student who has been coding since 9th grade. I build desktop and web applications in C++, JavaScript, React and Electron, experiment with machine learning in PyTorch, and study how systems get attacked so I can defend them properly.
 
 ---
 
@@ -127,13 +143,9 @@ As I improve, I'm turning these into more polished, documented projects with cle
 
 ---
 
-## Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/shreyansh-singh-851a09375)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discordapp.com/users/941354318714503239)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lab.shreyansh.singh@gmail.com)
-
 <div align="center">
+
+<img src="donut.gif" width="160" alt="Spinning Donut" />
 
 *Forging the gauntlet, one commit at a time.*
 
