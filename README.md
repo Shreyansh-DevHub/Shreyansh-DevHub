@@ -105,7 +105,7 @@ Every dev collects a few "stones" along the way. This is my gauntlet, and it's s
 
 | Project | Link |
 |:--|:--|
-| **Highlight: Spam vs Ham Classifier**<br />A Naive Bayes text classifier built from scratch in Rust, with no ML framework | [View project](https://github.com/Shreyansh-DevHub/RUST/tree/main/spam_classifier) |
+| **Highlight: Spam vs Ham Classifier**<br />A Naive Bayes text classifier built from scratch in Rust, with no ML framework | [View project](https://github.com/Shreyansh-DevHub/RUST/spam-classifier) |
 | **AI-HAR On-board BAS Experiment** | [View repo](https://github.com/Shreyansh-DevHub/AI-HAR-_On-board_BAS_Experiment) |
 | **ROOTED Farm Analysis App** | [View repo](https://github.com/Shreyansh-DevHub/ROOTED-farm-analysis-app) |
 | **Lotus Management Project** | [View repo](https://github.com/Shreyansh-DevHub/lotus-management-project) |
