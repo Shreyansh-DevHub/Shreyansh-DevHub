@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Shreyansh-DevHub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3200&pause=1000&color=F5A623&center=true&vCenter=true&width=760&height=70&lines=Build.+Break.+Defend.;C%2B%2B+%7C+Python+%7C+Java+%7C+JavaScript+%7C+Go" alt="Build. Break. Defend. | C++ | Python | Java | JavaScript | Go" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3200&pause=1000&color=F5A623&center=true&vCenter=true&width=760&height=70&lines=Build.+Break.+Defend.;C%2B%2B+%7C+Rust+%7C+Python+%7C+Java+%7C+JavaScript+%7C+Go" alt="Build. Break. Defend. | C++ | Rust | Python | Java | JavaScript | Go" />
 </a>
 
 <img src="assets/infinity-code-gauntlet.png" alt="The Infinity Code Gauntlet" width="100%" />
@@ -31,7 +31,7 @@
 
 ## About
 
-First-year B.Tech CSE student who has been coding since 9th grade. I build desktop and web applications in C++, JavaScript, React and Electron, experiment with machine learning in PyTorch, and study how systems get attacked so I can defend them properly.
+First-year B.Tech CSE student who has been coding since 9th grade. I build desktop and web applications in C++, JavaScript, React and Electron, write Rust, experiment with machine learning in PyTorch, and study how systems get attacked so I can defend them properly.
 
 ---
 
@@ -46,35 +46,25 @@ Every dev collects a few "stones" along the way. This is my gauntlet, and it's s
 | **Structure** | **Java** | Core Java roadmap and beginner projects |
 | **Web** | **JavaScript** | React, Electron and small productivity tools |
 | **Speed** | **Go** | Fundamentals and practice code |
-| **The Centerpiece** | **Rust** | Sits at the heart of the gauntlet on my wishlist. Next to claim. |
+| **The Centerpiece** | **Rust** | Newest stone: built a Naive Bayes spam classifier from scratch |
 
 > *Not all stones are equal yet, and that's the fun part. The gauntlet gets heavier as I learn more.*
 
 ---
 
-## What I do
+## What I'm doing now
 
-- Build desktop and web projects in **C++**, **JavaScript**, **React** and **Electron**
-- Explore **Java**, **Go** and **machine learning with PyTorch**
-- Practice **DSA** to build strong core computer science fundamentals
-
-## What I'm exploring
-
-- Network security, password hashing and log analysis
-- How systems get attacked, and how to defend them
-
-## What I'm doing right now
-
-- Learning **C++** as my main language for DSA and core computer science
-- Building desktop and web projects in C++ and JavaScript to understand real-world workflows
-- Exploring Java, Go, React.js and PyTorch alongside my core languages
-- Studying cybersecurity basics (network security, password hashing, log analysis) as a student learner
+- Building desktop and web projects with **C++**, **JavaScript**, **React** and **Electron**
+- Practising **DSA** in C++
+- Studying for **CompTIA Network+ and Security+**: network security, password hashing and log analysis
+- Exploring **Rust**, **Java**, **Go** and **machine learning with PyTorch**
 
 ---
 
 ## Tech & Tools
 
 [![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2b%2b&logoColor=white)](https://isocpp.org/)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](https://www.java.com/)
 [![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
@@ -106,7 +96,7 @@ Every dev collects a few "stones" along the way. This is my gauntlet, and it's s
 | Project | Link |
 |:--|:--|
 | **Highlight: Spam vs Ham Classifier**<br />A Naive Bayes text classifier built from scratch in Rust, with no ML framework | [View project](https://github.com/Shreyansh-DevHub/RUST/tree/main/spam-classifier) |
-| **AI-HAR On-board BAS Experiment** | [View repo](https://github.com/Shreyansh-DevHub/AI-HAR-_On-board_BAS_Experiment) |
+| **AI-HAR On-board BAS Experiment**<br />Camera-based monitor that checks the steps of a space-mission experiment, with voice alerts | [View repo](https://github.com/Shreyansh-DevHub/AI-HAR-_On-board_BAS_Experiment) |
 | **ROOTED Farm Analysis App** | [View repo](https://github.com/Shreyansh-DevHub/ROOTED-farm-analysis-app) |
 | **Lotus Management Project** | [View repo](https://github.com/Shreyansh-DevHub/lotus-management-project) |
 
@@ -118,6 +108,7 @@ I keep most of my work public to track my progress and share what I'm learning.
 - [`JavaScript`](https://github.com/Shreyansh-DevHub/JavaScript): small JS apps and experiments as I learn frontend and basic logic
 - [`React-JS`](https://github.com/Shreyansh-DevHub/React-JS): React practice projects (clock, to-do list, counter, color picker and more)
 - [`Python`](https://github.com/Shreyansh-DevHub/Python): 10 small Tkinter GUI apps, including a folder organizer and a Pomodoro timer
+- [`RUST`](https://github.com/Shreyansh-DevHub/RUST): Rust projects, including the spam classifier
 - [`Machine_Learning`](https://github.com/Shreyansh-DevHub/Machine_Learning): machine learning practice projects and experiments
 - [`Java`](https://github.com/Shreyansh-DevHub/Java): core Java learning roadmap and beginner projects
 - [`GoLang`](https://github.com/Shreyansh-DevHub/GoLang): Go fundamentals and practice code
@@ -133,7 +124,7 @@ As I improve, I'm turning these into more polished, documented projects with cle
 - [ ] Build a strong foundation in C++ and DSA during my first year of college and beyond
 - [ ] Use JavaScript and Electron for personal productivity tools and small desktop apps
 - [ ] Ship one polished security project, then grow into deeper cybersecurity work
-- [ ] Claim the centerpiece stone: pick up Rust
+- [ ] Build a second, larger project in Rust
 
 ---
 
