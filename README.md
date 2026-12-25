@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/Shreyansh-DevHub">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&duration=3200&pause=1000&color=F5A623&center=true&vCenter=true&width=760&height=70&lines=Build.+Break.+Defend.;C%2B%2B+%7C+Rust+%7C+Python+%7C+Java+%7C+JavaScript+%7C+Go" alt="Build. Break. Defend. | C++ | Rust | Python | Java | JavaScript | Go" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3200&pause=1000&color=F5A623&center=true&vCenter=true&width=760&height=70&lines=Build.+Break.+Defend.;C%2B%2B+%7C+Rust+%7C+Python+%7C+Java+%7C+JavaScript+%7C+Go" alt="Build. Break. Defend. | C++ | Rust | Python | Java | JavaScript | Go" />
 </a>
 
 <img src="assets/infinity-code-gauntlet.png" alt="The Infinity Code Gauntlet" width="100%" />
